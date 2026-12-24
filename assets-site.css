@@ -126,3 +126,20 @@ html[lang=en] .home-overview .overview-head{min-height:164px}html[lang=en] .home
 .footer-contact-links a{overflow-wrap:anywhere}
 .footer-contact-links b{color:var(--ink)}
 @media(max-width:650px){#article-list{grid-template-columns:1fr}.reader-page{padding-top:18px;padding-bottom:32px}.reader-page .original-reader{padding:16px}.footer-sections{grid-template-columns:1fr;gap:20px}.footer-main{align-items:flex-start;flex-direction:column;gap:8px}}
+
+/* V5.0 - informational service rate card */
+.rates-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,.8fr);gap:22px;align-items:start}
+.rate-list{padding:0;margin:0;background:white;border:1px solid var(--line);border-radius:6px;list-style:none;overflow:hidden}
+.rate-row{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:66px;padding:16px 22px;border-bottom:1px solid var(--line)}
+.rate-row:last-child{border:0}.rate-name{min-width:0}.rate-name h3{font-size:16px;line-height:1.45;margin:0;color:var(--ink);overflow-wrap:anywhere}
+.rate-price{color:#865b0c;font-size:28px;letter-spacing:-.05em;white-space:nowrap;font-weight:850;font-variant-numeric:tabular-nums}
+.rate-closed{color:#756a5b;border:1px solid var(--line);border-radius:30px;background:#f7f4ec;padding:5px 10px;font-size:12px;text-align:center}
+.rate-refund{display:inline-block;font-size:11px;font-weight:700;background:#fff1bb;color:#715010;border-radius:3px;margin-top:5px;padding:3px 7px}
+.rate-note{font-size:13px;line-height:1.65;color:#69502a;background:#fff4d8;border-left:3px solid #d5a42e;padding:12px 15px;margin:13px 0 0}
+.rate-contact{background:#fff4d4;border:1px solid #e3ca85;border-radius:6px;text-align:center;padding:26px 20px}
+.rate-contact h3{font-size:24px;line-height:1.35;margin:7px 0 16px;letter-spacing:-.035em}
+.wechat-qr{display:block;width:min(100%,230px);height:auto;margin:0 auto 14px;background:#fff;padding:6px;border:1px solid #e5d7ab;border-radius:6px}
+.rate-contact>strong{font-size:18px;letter-spacing:.015em;overflow-wrap:anywhere}
+.rate-contact p:not(.eyebrow){font-size:14px;line-height:1.7;color:var(--muted);margin:10px auto 0}
+.rate-contact p.rate-disclaimer{font-size:12px;border-top:1px solid #e2d2a8;padding-top:12px;margin-top:14px;max-width:300px}
+@media(max-width:800px){.rates-layout{grid-template-columns:1fr}.rate-contact{padding:22px 18px}.rate-row{padding:14px 16px;gap:12px}.rate-price{font-size:23px}.rate-name h3{font-size:15px}}
